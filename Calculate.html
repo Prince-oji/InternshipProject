@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Calculate.css">
+  <title>Eco-Tracker</title>
+</head>
+<body>
+  <header>
+    <div class="NV">
+      <nav class="navbar">
+        <div class="ECOT"><span class="logo"><img src="logoimg.jpeg" alt=""></span><font color="mediumaquamarine">Eco</font> tracker</div>
+        <div class="nav-links">
+          <a class="Hom" href="Home.html">Home</a>
+          <a class="Cal" href="Calculate.html">Calculate</a>
+          <a class="Abo" href="about.html">About</a>
+          <a class="Con" href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <h1 class="Heading">Calculate Your Footprint</h1>
+
+  <div class="Full-Group">
+    <div class="tabs">
+      <button class="tab active" data-tab="travel">Travel</button>
+      <button class="tab" data-tab="energy">Home Energy</button>
+      <button class="tab" data-tab="diet">Diet</button>
+      <button class="tab" data-tab="purchases">Purchases</button>
+    </div>
+<!-- Travel -->
+    <div id="travel" class="tab-content active">
+      <div class="form-group">
+        <label for="flights">Flights (hours per year)</label>
+        <input type="number" id="flights" placeholder="e.g., 10" name="flights" required>
+      </div>
+      <div class="form-group">
+        <label>Car Travel (km per week)</label>
+        <input type="number" id="carKm" placeholder="e.g., 150" name="carKm" required>
+      </div>
+      <div class="form-group">
+        <label>Public Transport (km per week)</label>
+        <input type="number" id="transport" placeholder="e.g., 50" name="transport" required>
+      </div>
+      <div class="form-group">
+        <label>Primary Car Type</label>
+        <select id="carType" required>
+          <option value="">Select...</option>
+          <option value="petrol">Petrol</option>
+          <option value="diesel">Diesel</option>
+          <option value="hybrid">Hybrid</option>
+          <option value="electric">Electric</option>
+        </select>
+      </div>
+    </div>
+<!-- Energy -->
+    <div id="energy" class="tab-content">
+      <div class="form-group">
+        <label>Electricity Usage (kWh per month)</label>
+        <input type="number" id="electricity" placeholder="e.g., 250" required>
+      </div>
+      <div class="form-group">
+        <label>Cooking Fuel Type</label>
+        <select id="fuelType" required>
+          <option value="">Select...</option>
+          <option value="gas">LPG / CNG</option>
+          <option value="electric">Electric</option>
+          <option value="biogas">Biogas</option>
+          <option value="wood">Wood or Coal</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Number of Air Conditioners</label>
+        <input type="number" id="ac" placeholder="e.g., 2" required>
+      </div>
+      <div class="form-group">
+        <label>Energy Saving Practices</label>
+        <select id="energyPractice" required>
+          <option value="">Select...</option>
+          <option value="none">None</option>
+          <option value="some">Occasionally turn off lights</option>
+          <option value="efficient">Use energy-efficient appliances</option>
+          <option value="solar">Use solar panels</option>
+        </select>
+      </div>
+    </div>
+<!-- Diet -->
+    <div id="diet" class="tab-content">
+      <div class="form-group">
+        <label>Diet Type</label>
+        <select id="dietType" required>
+          <option value="">Select...</option>
+          <option value="meat">Non-Vegetarian (daily meat)</option>
+          <option value="mixed">Flexitarian (sometimes meat)</option>
+          <option value="veg">Vegetarian</option>
+          <option value="vegan">Vegan</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Average Food Waste (kg per month)</label>
+        <input type="number" id="waste" placeholder="e.g., 3" required>
+      </div>
+      <div class="form-group">
+        <label>Food Source Preference</label>
+        <select id="foodSource" required>
+          <option value="">Select...</option>
+          <option value="local">Locally grown produce</option>
+          <option value="mixed">Mix of local and imported</option>
+          <option value="imported">Mostly imported / packaged food</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Preferred Protein Source</label>
+        <select id="proteinSource" required>
+          <option value="">Select...</option>
+          <option value="meat">Red or white meat</option>
+          <option value="fish">Fish / Seafood</option>
+          <option value="eggs">Eggs & Dairy</option>
+          <option value="plant">Plant-based proteins</option>
+        </select>
+      </div>
+    </div>
+<!-- Purchases -->
+    <div id="purchases" class="tab-content">
+      <div class="form-group">
+        <label>Clothing Purchases (items per month)</label>
+        <input type="number" id="clothes" placeholder="e.g., 4" required>
+      </div>
+      <div class="form-group">
+        <label>Electronics Purchases (per year)</label>
+        <input type="number" id="electronics" placeholder="e.g., 2" required>
+      </div>
+      <div class="form-group">
+        <label>Online Shopping Frequency</label>
+        <select id="shopping" required>
+          <option value="">Select...</option>
+          <option value="rare">Rarely (few times a year)</option>
+          <option value="monthly">Once a month</option>
+          <option value="weekly">Every week</option>
+          <option value="daily">Almost daily</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Use of Recyclable / Second-hand Items</label>
+        <select id="recycle" required>
+          <option value="">Select...</option>
+          <option value="never">Never</option>
+          <option value="sometimes">Sometimes</option>
+          <option value="often">Often</option>
+          <option value="always">Always</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="button-group">
+      <button id="calculateBtn"><strong>Calculate Footprint</strong></button>
+      <button id="resetBtn"><strong>Reset</strong></button>
+    </div>
+  </div>
+  <script src="Calculate.js"></script>
+</body>
+</html>

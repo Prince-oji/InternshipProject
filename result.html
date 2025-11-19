@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eco-Tracker | Result</title>
+  <link rel="stylesheet" href="Result.css">
+</head>
+<body>
+  <header>
+    <div class="NV">
+      <nav class="navbar">
+        <div class="ECOT"><span class="logo"><img src="logoimg.jpeg" alt=""></span><font color="mediumaquamarine">Eco</font> tracker</div>
+        <div class="nav-links">
+          <a class="Hom" href="Home.html">Home</a>
+          <a class="Cal" href="Calculate.html">Calculate</a>
+          <a class="Abo" href="about.html">About</a>
+          <a class="Con" href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <section class="result-container">
+  <div class="result-box">
+    <h2>Your Carbon Footprint</h2>
+    <h1 id="totalFootprint">0.0</h1>
+    <p>tons CO₂e per year</p>
+    <!-- Travel -->
+    <div class="category">
+      <label>Travel</label>
+      <div class="bar"><div class="fill" id="travelBar">0%</div></div>
+      <p class="emission">Carbon emitted: <span id="travelValue">0</span> kg CO₂e</p>
+    </div>
+<!-- Energy -->
+    <div class="category">
+      <label>Home Energy</label>
+      <div class="bar"><div class="fill" id="energyBar">0%</div></div>
+      <p class="emission">Carbon emitted: <span id="energyValue">0</span> kg CO₂e</p>
+    </div>
+<!-- Diet -->
+    <div class="category">
+      <label>Diet</label>
+      <div class="bar"><div class="fill" id="dietBar">0%</div></div>
+      <p class="emission">Carbon emitted: <span id="dietValue">0</span> kg CO₂e</p>
+    </div>
+<!-- Purchases -->
+    <div class="category">
+      <label>Purchases</label>
+      <div class="bar"><div class="fill" id="purchasesBar">0%</div></div>
+      <p class="emission">Carbon emitted: <span id="purchasesValue">0</span> kg CO₂e</p>
+    </div>
+  </div>
+</section>
+  <script src="Result.js"></script>
+</body>
+</html>

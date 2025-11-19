@@ -1,0 +1,1 @@
+“localStorage.setItem("ecoData", JSON.stringify(data));”

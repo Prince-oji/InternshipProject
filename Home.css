@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.6;
+  padding-top: 110px; 
+}
+.logo img {
+    width: 69px;
+    height: 43px;
+    margin-right: 10px;
+    vertical-align: top;
+}
+.NV {
+  width: 100%;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px 6%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transition: box-shadow 0.3s ease;
+}
+.ECOT {
+  font-size: 30px;
+  font-weight: bold;
+  color: #000;
+}
+.nav-links {
+  display: flex;
+  gap: 1.8rem;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+.nav-links a:hover {
+  color: rgb(39, 219, 198);
+}
+.welcome {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 9%;
+}
+.ECOimg img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.desc p {
+    font-size: 60px;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.desc h3 {
+    font-size: 20px;
+    text-align: left;
+    color: rgb(77, 154, 77);
+    max-width: 600px;
+}
+button {
+    display: block;
+    padding: 15px;
+    width: 250px;
+    border-radius: 7px;
+    background-color: rgb(39, 219, 198);
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin: 40px 9%;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+button:hover {
+    background-color: rgb(24, 165, 153);
+    transform: translateY(-2px);
+}
+.slideshow-container {
+  position: relative;
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.slide {
+  background-size: cover;
+  width: 100%;
+  height: 400px; 
+  object-fit: cover;
+  display: none;
+  transition: opacity 4s ease-in-out;
+  transition: transform 2s ease;
+}
+.slide.active {
+  display: block;
+  opacity: 1;
+}
+.Slidebox{
+  height:60vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer {
+  background-color: #f8fdfb;
+  color: #333;
+  padding: 50px 8% 20px;
+  border-top: 3px solid mediumaquamarine;
+  margin-top: 50px;
+  box-shadow: 0 -2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-section h3 {
+  color: #2a7d5f;
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.footer-section p, 
+.footer-section a {
+  font-size: 16px;
+  color: #333;
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+.footer-section a:hover {
+  color: mediumaquamarine;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #bfe6d6;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
